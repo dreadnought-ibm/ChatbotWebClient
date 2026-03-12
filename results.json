@@ -1,0 +1,23 @@
+[
+  {
+    "index": 1,
+    "message": "Hi, what can you help me with?",
+    "response": "Hmm, I wish I could answer that right now but I'm still learning.",
+    "status": "ok",
+    "time": "2026-03-03T17:26:54.976385"
+  },
+  {
+    "index": 2,
+    "message": "I want to check my booking status",
+    "response": "Last Name of the primary contact",
+    "status": "ok",
+    "time": "2026-03-03T17:27:06.827463"
+  },
+  {
+    "index": 3,
+    "message": "My PNR is ABC123",
+    "response": "None of these",
+    "status": "ok",
+    "time": "2026-03-03T17:27:18.102113"
+  }
+]
